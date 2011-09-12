@@ -5,16 +5,23 @@ Before we get into the random pile of resources and their links.  Things you sho
 ** Landsat terracolor for Alaska
 ** NASA Bluemarble
 ** References (high resolution/orientation layers)
+* Remote Sensing Tutorials (not vetted for usefulness yet)
+** "NASA RST":http://rst.gsfc.nasa.gov/
+** "Principles of Remote Sensing":http://www.crisp.nus.edu.sg/~research/tutorial/rsmain.htm
+** "Spatial Hydrology Tutorial Collection":http://www.spatialhydrology.com/tutorial.html
+** "NOAA Satellite and Information Service education links ":http://noaasis.noaa.gov/NOAASIS/ml/education.html
+** "Will Bakker's RS link collection":http://members.home.nl/wim.h.bakker/rs.html
 
 h2. AVHRR - NOAA
-collected since 1981 - 1.1 km pixels 
+collected since 1981 - 1.1 km pixels - freely available
 * "homepage":http://eros.usgs.gov : http://eros.usgs.gov
 * "specs":http://noaasis.noaa.gov/NOAASIS/ml/avhrr.html :
 * "overview":http://en.wikipedia.org/wiki/Advanced_Very_High_Resolution_Radiometer
 * GINA: "alaska archive":http://sv.gina.alaska.edu - /nexus/silo/AVHRR
 
+
 h2. MODIS - NASA
-collected since: 1999 (terra) and 2002 (aqua). 1 km and 250m pixels (+more)
+collected since: 1999 (terra) and 2002 (aqua). 1 km and 250m pixels (+more) - freely available
 * "homepage":http://modis.gsfc.nasa.gov/ : http://modis.gsfc.nasa.gov/
 * "specs":http://modis.gsfc.nasa.gov/about/specifications.php
 * "overview":http://en.wikipedia.org/wiki/Moderate-Resolution_Imaging_Spectroradiometer
@@ -22,19 +29,24 @@ collected since: 1999 (terra) and 2002 (aqua). 1 km and 250m pixels (+more)
 * GINA: "easy access":http://dds.gina.alaska.edu/public/fire/imagery_full_color/current - GINA's true color geotiffs for fire service
 
 h2. SPOT - French/commercial
-Primarily care about SPOT5 since we (UAF) have access to a pile of SPOT5 source scenes.
+Primarily care about SPOT5 since we (UAF) have access to a pile of SPOT5 source scenes. - commercially available with restrictive licensing for purchasers. 
 * "homepage":http://spot.com
 * "specs":http://www.satimagingcorp.com/satellite-sensors/spot-5.html
 * "overview":http://en.wikipedia.org/wiki/SPOT_(satellite)
 * GINA: "alaska archive":http://browse.alaskamapped.org/#browse/search?location=SPOT5.SDMI
 
 h2. ASTER - Japanese
+Launched 1999 - restricted access (even more so since 2009).
 * "homepage":http://asterweb.jpl.nasa.gov/
 * "specs":http://www.satimagingcorp.com/satellite-sensors/aster.html
 * "overview":http://en.wikipedia.org/wiki/Advanced_Spaceborne_Thermal_Emission_and_Reflection_Radiometer
 * GINA: "ASTER G-DEM for Alaska":http://wms.alaskamapped.org/wcs # DEM derived from ASTER available as a WCS feed
 
-
+h2. GOES - Geostationary Operational Environmental Satellite
+** "Overview":http://www.oso.noaa.gov/goes/
+** "specs/wikipedia":http://en.wikipedia.org/wiki/Geostationary_Operational_Environmental_Satellite
+** "NOAA's alaska page":http://www.goes.noaa.gov/ak1.html
+** Some Alaska archive available from GINA: http://sv.gina.alaska.edu
 
 h2. USGS - Various datasets Source
 
