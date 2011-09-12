@@ -1,6 +1,10 @@
 h1. GEOS-422 lab 1 - remote sensing resources
 
-h2. [[Baselayers]]
+Before we get into the random pile of resources and their links.  Things you should have on hand:
+*  [[Baselayers]]
+** Landsat terracolor for Alaska
+** NASA Bluemarble
+** References (high resolution/orientation layers)
 
 h2. AVHRR - NOAA
 collected since 1981 - 1.1 km pixels 
