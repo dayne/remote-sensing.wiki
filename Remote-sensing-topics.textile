@@ -1,0 +1,4 @@
+Here is a collection of pages/topics not well organized with links to the page I found useful while trying to make all the pieces fit together correctly:
+
+* Electromagnetic Radiation
+** "Planck's Constant":http://en.wikipedia.org/wiki/Planck_constant - useful background information when trying to figure relationship between wavelength, frequency, speed of light, and the quanta (energy) of that pixel.
