@@ -12,6 +12,8 @@ Before we get into the random pile of resources and their links.  Things you sho
 ** "NOAA Satellite and Information Service education links ":http://noaasis.noaa.gov/NOAASIS/ml/education.html
 ** "Will Bakker's RS link collection":http://members.home.nl/wim.h.bakker/rs.html
 
+[[Remote sensing topics]] - this is my page of useful concept pages.
+
 h2. AVHRR - NOAA
 collected since 1981 - 1.1 km pixels - freely available
 * "homepage":http://eros.usgs.gov : http://eros.usgs.gov
