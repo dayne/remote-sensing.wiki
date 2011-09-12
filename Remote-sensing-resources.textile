@@ -1,7 +1,6 @@
-h1. GEOS-422 lab 1 - remote sensing sources
+h1. GEOS-422 lab 1 - remote sensing resources
 
-
-h2.AVHRR - NOAA
+h2. AVHRR - NOAA
 collected since 1981 - 1.1 km pixels
 * "homepage":http://eros.usgs.gov : http://eros.usgs.gov
 * "specs":http://noaasis.noaa.gov/NOAASIS/ml/avhrr.html :
@@ -30,5 +29,25 @@ h2. ASTER - Japanese
 * "ASTER G-DEM for Alaska":http://wms.alaskamapped.org/wcs # DEM derived from ASTER available as a WCS feed
 
 
+
 h2. USGS - Various datasets Source
-A vast archive of various sensors. What we care about right now is their "Satellite Products":http://eros.usgs.gov/#/Find_Data/Products_and_Data_Available/Satellite_Products search interface.
+
+A vast archive of various sensors. What we care about right now is their "Satellite Products":http://eros.usgs.gov/#/Find_Data/Products_and_Data_Available/Satellite_Products search interface.  Spending a few minutes figuring out their query system can be useful for finding relavent DEM, NDVI, Landsat, ortho imagery, and other datasets.
+
+h2. Vector datasets (GIS orientation layers or classification layers):
+* "Alaska Geographic Data Clearinghouse":http://agdc.usgs.gov/
+* "Alaska State Geospatial Data Clearinghouse":http://www.asgdc.state.ak.us/
+* "USGS Landcover Institute":http://landcover.usgs.gov/
+** "North America":http://landcover.usgs.gov/landcoverdata.php#na
+
+h2. Elevation datasets
+* "AlaskaMapped":http://browse.alaskamapped.org
+** USGS NED for Alaska
+** ASTER GDEM for Alaska
+** Lidar datasets for various parts of Alaska including Fairbanks and Kenai borough
+* "USGS NED official website":http://ned.usgs.gov/
+* [[SRTM]] - Shuttle Radar Topography Mission (not so useful in Alaska)
+** "USGS website":http://srtm.usgs.gov/
+** "NASA website":http://www2.jpl.nasa.gov/srtm/
+
+
