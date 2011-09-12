@@ -1,0 +1,34 @@
+h1. GEOS-422 lab 1 - remote sensing sources
+
+
+h2.AVHRR - NOAA
+collected since 1981 - 1.1 km pixels
+* "homepage":http://eros.usgs.gov : http://eros.usgs.gov
+* "specs":http://noaasis.noaa.gov/NOAASIS/ml/avhrr.html :
+* "overview":http://en.wikipedia.org/wiki/Advanced_Very_High_Resolution_Radiometer
+* "alaska archive":http://sv.gina.alaska.edu - /nexus/silo/AVHRR
+
+h2. MODIS - NASA
+collected since: 1999 (terra) and 2002 (aqua). 1 km and 250m pixels (+more)
+* "homepage":http://modis.gsfc.nasa.gov/ : http://modis.gsfc.nasa.gov/
+* "specs":http://modis.gsfc.nasa.gov/about/specifications.php
+* "overview":http://en.wikipedia.org/wiki/Moderate-Resolution_Imaging_Spectroradiometer
+* "alaska archive":http://sv.gina.alaska.edu - /nexus/silo/{t1,a1}/
+* "easy access":http://dds.gina.alaska.edu/public/fire/imagery_full_color/current - GINA's true color geotiffs for fire service
+
+h2. SPOT - French/commercial
+Primarily care about SPOT5 since we (UAF) have access to a pile of SPOT5 source scenes.
+* "homepage":http://spot.com
+* "specs":http://www.satimagingcorp.com/satellite-sensors/spot-5.html
+* "overview":http://en.wikipedia.org/wiki/SPOT_(satellite)
+* "alaska archive":http://browse.alaskamapped.org/#browse/search?location=SPOT5.SDMI
+
+h2. ASTER - Japanese
+* "homepage":http://asterweb.jpl.nasa.gov/
+* "specs":http://www.satimagingcorp.com/satellite-sensors/aster.html
+* "overview":http://en.wikipedia.org/wiki/Advanced_Spaceborne_Thermal_Emission_and_Reflection_Radiometer
+* "ASTER G-DEM for Alaska":http://wms.alaskamapped.org/wcs # DEM derived from ASTER available as a WCS feed
+
+
+h2. USGS - Various datasets Source
+A vast archive of various sensors. What we care about right now is their "Satellite Products":http://eros.usgs.gov/#/Find_Data/Products_and_Data_Available/Satellite_Products search interface.
