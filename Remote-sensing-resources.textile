@@ -1,20 +1,23 @@
 h1. GEOS-422 lab 1 - remote sensing resources
 
-Before we get into the random pile of resources and their links.  Things you should have on hand:
+Target audience for this information is the GEOS-422 remote sensing students:
+
+Things you should have on hand:
 *  [[Baselayers]]
-** Landsat terracolor for Alaska
-** NASA Bluemarble
+** [[Landsat terracolor]] for Alaska
+** [[NASA Bluemarble]]
 ** References (high resolution/orientation layers)
-* Remote Sensing Tutorials (not vetted for usefulness yet)
-** "NASA RST":http://rst.gsfc.nasa.gov/
-** "Principles of Remote Sensing":http://www.crisp.nus.edu.sg/~research/tutorial/rsmain.htm
-** "Spatial Hydrology Tutorial Collection":http://www.spatialhydrology.com/tutorial.html
-** "NOAA Satellite and Information Service education links ":http://noaasis.noaa.gov/NOAASIS/ml/education.html
-** "Will Bakker's RS link collection":http://members.home.nl/wim.h.bakker/rs.html
+* [[GIS Tools]]
+** [[QGIS]] - Quantum GIS
+** [[FWTools]] - Set of Open Source GIS binaries for Windows & Linux users made up of:
+*** [[GDAL]] - Geospatial Data Abstraction Library (See the [[FWTools]] for this)
+*** [[MapServer]] - Web mapping package of awesome!  Make your own [[WMS]], [[WCS]], and such.
+*** [[Python]] - scripting language used a lot in opensource GIS land
+
 
 [[Remote sensing topics]] - this is my page of useful concept pages.
 
-h2. AVHRR - NOAA
+h2. [[AVHRR]] - NOAA
 
 collected since 1981 - 1.1 km pixels - freely available
 
@@ -24,7 +27,7 @@ collected since 1981 - 1.1 km pixels - freely available
 * GINA: "alaska archive":http://sv.gina.alaska.edu - /nexus/silo/AVHRR
 
 
-h2. MODIS - NASA
+h2. [[MODIS]] - NASA
 
 collected since: 1999 (terra) and 2002 (aqua). 1 km and 250m pixels (+more) - freely available
 
@@ -81,4 +84,11 @@ h2. Elevation datasets
 ** "USGS website":http://srtm.usgs.gov/
 ** "NASA website":http://www2.jpl.nasa.gov/srtm/
 
+h3. Random links (checking off lab 1 exercise below here)
 
+Remote Sensing Tutorials (not vetted for usefulness yet)
+* "NASA RST":http://rst.gsfc.nasa.gov/
+* "Principles of Remote Sensing":http://www.crisp.nus.edu.sg/~research/tutorial/rsmain.htm
+* "Spatial Hydrology Tutorial Collection":http://www.spatialhydrology.com/tutorial.html
+* "NOAA Satellite and Information Service education links ":http://noaasis.noaa.gov/NOAASIS/ml/education.html
+* "Will Bakker's RS link collection":http://members.home.nl/wim.h.bakker/rs.html
