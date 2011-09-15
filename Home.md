@@ -3,4 +3,4 @@ This is a work in progress.  A place to document things related to the [UAF](htt
 _Feel free to dive in and help organize and expand this effort_
 
 * [[remote sensing resources]]
-* [[Rayleigh scattering]]
+* [[remote sensing concepts]]
