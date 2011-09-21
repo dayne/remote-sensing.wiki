@@ -1,4 +1,4 @@
-Satellites I'll be caring about
+Satellites - and their major sensor - I care about:
 
 * [[AVHRR]]
 * [[AQUA]]
