@@ -1,10 +1,9 @@
 Satellites - and their major sensor - I care about:
 
-* [[AVHRR]]
-* [[AQUA]]
-* [[TERRA]]
-* [[Landsat]]
-* [[SPOT5]]
-* [[SPOT4]]
+* NOAA-?? series: [[AVHRR]]
+* [[AQUA]] - [[MODIS]]
+* [[TERRA]] - [[MODIS]]
+* [[Landsat]] series - [[ETM]]
+* [[SPOT5]] - [[SPOT5 HRG]] & [[SPOT5 HRS]]
 * [[DMSP]]
 * [[NPP]]
