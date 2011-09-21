@@ -3,7 +3,7 @@
 main web links: [wikipedia](http://en.wikipedia.org/wiki/Advanced_Very_High_Resolution_Radiometer) - [noaa's NOAASIS](http://noaasis.noaa.gov/NOAASIS/ml/avhrr.html)
 
 ### Overview
-A sensor on a series of NOAA satellites.  There have been three revisions of this sensor: AVHRR, AVHRR/2, AVHRR/3.  AVHRR/3 first flown on [[NOAA-15]] in 1998.
+A sensor on a series of NOAA [[satellites]].  There have been three revisions of this sensor: AVHRR, AVHRR/2, AVHRR/3.  AVHRR/3 first flown on [[NOAA-15]] in 1998.
 
 ### AVHRR/3 Channel Characteristics [l](http://noaasis.noaa.gov/NOAASIS/ml/avhrr.html)
 
