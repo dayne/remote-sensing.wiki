@@ -10,6 +10,7 @@ One of a pair of polar orbiting satellites that have the [[MODIS]] sensor.  [[Te
 While Aqua passes over Alaska it is in recorder playback mode.  This means it stops doing direct broadcast and switches to global swath dump mode to the [[Gilmore Creek]] receiving station.  Ramification of this is that the higher data rate of the global dump is too high for [[GINA]] to receive and real-time MODIS products are not readily available compared to the near real-time of [[Terra]]'s [[MODIS]] dumps over Alaska.
 
 Random Vidoes I found amusing of Aqua:
+
 * [Day in the life of Aqua](http://www.youtube.com/watch?v=mWl-5m14nKk) - [[Mercator]] painting of Earth surface
 * [CG Launch of Aqua](http://www.archive.org/details/VE-VID-16076)
 * [Aqua orbit](http://aqua.nasa.gov/doc/viz/media/aqua_orbit.mpg) - 3d then [[Mercator]] path animation of Aqua
