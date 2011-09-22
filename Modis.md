@@ -1,4 +1,15 @@
 # Moderate-Resolution Imaging Spectroradiometer
 
-On [[Terra]] and [[Aqua]] [[satellites]].
+main web links: [wikipedia](http://en.wikipedia.org/wiki/Moderate-Resolution_Imaging_Spectroradiometer) - [NASA](http://modis.gsfc.nasa.gov) - [NASA's MODIS specs](http://modis.gsfc.nasa.gov/about/specifications.php)
 
+### Overview
+On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsfc.nasa.gov/about/specifications.php) page is pretty awesome but the highlights:
+
+* 32 bands - highlights
+ * 1-2: 250 m spatial res: band 1 (red .62 - .67µm) and band 2 (NIR .841 - .876µm) - Land/Clouds/Aerosols
+ * 3-7: 500 m spatial res: 3 (blue .459 - .479µm) , 4 (yellow .545 - .565µm) , 5 (NIR 1.230 - 1.250µm)
+ * 8-19: 1000 m spatial res: 8,9 ( blue ) 10, 11,12 (green) 13,14,15 (red) 17,18,19 (NIR)
+ * 20-32: 1000 m spatial res: Mid Infrared from 3.66µm up to 14.385µm
+
+### Dayne's notes:
+NDVI is made from b1 / b2 --- so resolution is 250m
