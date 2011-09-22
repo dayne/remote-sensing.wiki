@@ -1,6 +1,6 @@
 # Aqua
 
-One of a pair of polar orbiting satellites that have the [[MODIS]] sensor.  [[Terra]] being Aqua's buddy.  Launched in 2002 with design life of 6 years (as of 2011 3+ years of cake).
+One of a pair of polar orbiting [[satellites]] that have the [[MODIS]] sensor.  [[Terra]] being Aqua's buddy.  Launched in 2002 with design life of 6 years (as of 2011 3+ years of cake).
 
 705 km orbit height with 1:30 p.m. ascending at equator.  2330 km cross track (swath width).  
 
