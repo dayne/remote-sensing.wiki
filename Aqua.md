@@ -15,5 +15,5 @@ Random Vidoes I found amusing of Aqua:
 * [CG Launch of Aqua](http://www.archive.org/details/VE-VID-16076) - they used a rocket!  This is Rocket Science!
 * [Aqua orbit](http://aqua.nasa.gov/doc/viz/media/aqua_orbit.mpg) - 3d then [[Mercator]] path animation of Aqua
 * [Aqua CERES animation](http://aqua.nasa.gov/doc/viz/media/aqua_ceres.mpg) - shows the CERES sensors sweeping patterns
-* [Aqua MODIS animation](http://aqua.nasa.gov/doc/viz/media/aqua_modis.mpg) - shows the MODIS sensor sweeping pattern (great example of why us Alaskans near pole get lucky for overlap coverage)
+* [Aqua MODIS animation](http://aqua.nasa.gov/doc/viz/media/aqua_modis.mpg) - shows the MODIS sensor sweeping pattern (great example of why Alaskans near pole get lucky for overlap coverage)
 
