@@ -9,17 +9,17 @@ A sensor on a series of NOAA [[satellites]].  There have been three revisions of
 
 6 channels, all 1.09km resolution at Nadir
 
-* 1 : 0.58 to 0.68 (um)
+* 1 : 0.58 to 0.68 (um) - green to orange
  * Daytime cloud and surface mapping
-* 2 : 0.725 - 1.00 (um)
+* 2 : 0.725 - 1.00 (um) - red to NIR
  * Land-water boundaries
-* 3A : 1.58 - 1.64 (um)
+* 3A : 1.58 - 1.64 (um) - NIR
  * Snow and ice detection
-* 3B : 3.55 - 3.93 (um)
+* 3B : 3.55 - 3.93 (um) - MIR
  * Night cloud mapping, sea surface temperature
-* 4 : 10.30 - 11.30 (um)
+* 4 : 10.30 - 11.30 (um) - MIR
 * Night cloud mapping, sea surface temperature
-* 5 : 11.50 - 12.50 
+* 5 : 11.50 - 12.50 - MIR
  * Sea surface temperature
 
 _Dayne's questions_
