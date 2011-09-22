@@ -4,7 +4,7 @@
 
 > NDVI = (NIR - VIS) / (NIR + VIS) 
 
-* [[MODIS]] : b1 (red) and b2 (NIR) used - both 250m spectral resolution.
+* [[MODIS]] : b1 (red) and b2 (NIR) - 250m spectral resolution.
 * [[Landsat]] : 
-* [[AVHRR]] : 
-* [[SPOT5]] : b2 (red) and b3 (NIR) used - both 10m spectral resolution
+* [[AVHRR]] : b1 (vis) and b2 (red/NIR) - 1.1 km spectral resolution
+* [[SPOT5]] : b2 (red) and b3 (NIR) - 10m spectral resolution
