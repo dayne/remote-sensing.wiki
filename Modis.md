@@ -12,8 +12,8 @@ On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsf
  * 20-32: 1000 m spatial res: Mid Infrared from 3.66µm up to 14.385µm
 
 ### Dayne's notes:
-NDVI from MODIS: 
+[[NDVI]] from MODIS: 
 
 > (b2 - b1) / (b2 + b2)
 
-MODIS derived NDVI is 250 resolution
+MODIS derived [[NDVI]] is 250 resolution
