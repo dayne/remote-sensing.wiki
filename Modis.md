@@ -14,8 +14,9 @@ On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsf
  * http://upload.wikimedia.org/wikipedia/commons/5/5e/MODIS_ATM_solar_irradiance.jpg
 
 ### Dayne's notes:
-[[NDVI]] from MODIS: 
+
+[[NDVI]] from MODIS from red (b1) and NIR (b2):
 
 > (b2 - b1) / (b2 + b2)
 
-MODIS derived [[NDVI]] is 250 resolution [1](http://www.pecad.fas.usda.gov/cropexplorer/modis_summary/modis_description.cfm?regionid=us&mtitle=Terra%20NDVI)
+This means MODIS derived [[NDVI]] is 250 resolution [source](http://www.pecad.fas.usda.gov/cropexplorer/modis_summary/modis_description.cfm?regionid=us&mtitle=Terra%20NDVI) - [confirmed](http://www.glcf.umd.edu/data/ndvi/description.shtml)
