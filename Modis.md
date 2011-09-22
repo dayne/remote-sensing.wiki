@@ -13,5 +13,7 @@ On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsf
 
 ### Dayne's notes:
 NDVI from MODIS: 
+
 > (b2 - b1) / (b2 + b2)
+
 MODIS derived NDVI is 250 resolution
