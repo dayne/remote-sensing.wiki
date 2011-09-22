@@ -7,7 +7,7 @@ A sensor on a series of NOAA [[satellites]].  There have been three revisions of
 
 ### AVHRR/3 Channel Characteristics [l](http://noaasis.noaa.gov/NOAASIS/ml/avhrr.html)
 
-6 channels, all 1.09km resolution at Nadir
+6 channels, all 1.09km (1.1km) resolution at Nadir
 
 * 1 : 0.58 to 0.68 (um) - green to orange
  * Daytime cloud and surface mapping
