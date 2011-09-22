@@ -10,7 +10,7 @@ On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsf
  * 3-7: 500 m spatial res: 3 (blue .459 - .479µm) , 4 (yellow .545 - .565µm) , 5 (NIR 1.230 - 1.250µm)
  * 8-19: 1000 m spatial res: 8,9 ( blue ) 10, 11,12 (green) 13,14,15 (red) 17,18,19 (NIR)
  * 20-32: 1000 m spatial res: Mid Infrared from 3.66µm up to 14.385µm
-* MODIS ATM solar irradiance curve - Comparison of EMR from Sun at top of atmosphere and transmitted back from Earth surface
+* MODIS ATM solar irradiance curve - Comparison of EMR from Sun incident at top of atmosphere and from Earth surface
  * http://upload.wikimedia.org/wikipedia/commons/5/5e/MODIS_ATM_solar_irradiance.jpg
 
 ### Dayne's notes:
