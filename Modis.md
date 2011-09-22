@@ -16,4 +16,4 @@ On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsf
 
 > (b2 - b1) / (b2 + b2)
 
-MODIS derived [[NDVI]] is 250 resolution [l](http://www.pecad.fas.usda.gov/cropexplorer/modis_summary/modis_description.cfm?regionid=us&mtitle=Terra%20NDVI)
+MODIS derived [[NDVI]] is 250 resolution [1](http://www.pecad.fas.usda.gov/cropexplorer/modis_summary/modis_description.cfm?regionid=us&mtitle=Terra%20NDVI)
