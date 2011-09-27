@@ -5,6 +5,7 @@ main web links: [wikipedia](http://en.wikipedia.org/wiki/Moderate-Resolution_Ima
 ### Overview
 On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsfc.nasa.gov/about/specifications.php) page is pretty awesome but the highlights:
 
+* whisk-broom sensor - 2330 km swathwidth
 * 32 bands - highlights
  * 1-2: 250 m spatial res: band 1 (red .62 - .67µm) and band 2 (NIR .841 - .876µm) - Land/Clouds/Aerosols
  * 3-7: 500 m spatial res: 3 (blue .459 - .479µm) , 4 (yellow .545 - .565µm) , 5 (NIR 1.230 - 1.250µm)
@@ -12,6 +13,11 @@ On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsf
  * 20-32: 1000 m spatial res: Mid Infrared from 3.66µm up to 14.385µm
 * MODIS ATM solar irradiance curve - Comparison of EMR from Sun incident at top of atmosphere and from Earth surface
  * http://upload.wikimedia.org/wikipedia/commons/5/5e/MODIS_ATM_solar_irradiance.jpg
+* Deliveries:
+ * level 1 swath available from [[GINA]]
+ * Granules: NASA breaks up into 5 minute granules for download: 2330km by 2040km - 288 granules acquired in a day.
+ * MODIS tile format : 1200km x 1200km non-overlapping in MODIS equal area sinusoidal projection centered on 0 lat 0 lon.
+  * extreme distortion in shape and area for Alaskan users
 
 ### Dayne's notes:
 
