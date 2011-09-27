@@ -26,3 +26,10 @@ On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsf
 > (b2 - b1) / (b2 + b2)
 
 This means MODIS derived [[NDVI]] is 250 resolution [source](http://www.pecad.fas.usda.gov/cropexplorer/modis_summary/modis_description.cfm?regionid=us&mtitle=Terra%20NDVI) - [confirmed](http://www.glcf.umd.edu/data/ndvi/description.shtml)
+
+The [NASA direct readout](http://directreadout.sci.gsfc.nasa.gov/) people provide some useful tools for processing raw MODIS data.
+
+### Processing MODIS:
+
+* [CREFL](http://directreadout.sci.gsfc.nasa.gov/index.cfm?section=home&page=news2010#12/9/2010) - Corrected Reflectance
+ * useful tool for atmospheric correction
