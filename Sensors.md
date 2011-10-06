@@ -1,4 +1,6 @@
 The [[satellites]] page is probably a better starting page than this.
 
-* [[MODIS]]
-* [[AVHRR]]
+* [[MODIS]] - [[Aqua]] and [[Terra]]
+* [[AVHRR]] - Series of satellites
+* [[TM]] - [[Landsat]] specifically [[Landsat5]]
+* [[ETM+]] - [[Landsat]] specifically [[Landsat7]]
