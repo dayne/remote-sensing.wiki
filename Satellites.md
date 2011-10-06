@@ -1,4 +1,4 @@
-Satellites - and their major sensor - I care about:
+Satellites - and their major [[sensors]] - I care about:
 
 * NOAA-?? series: [[AVHRR]]
 * [[AQUA]] - [[MODIS]]
