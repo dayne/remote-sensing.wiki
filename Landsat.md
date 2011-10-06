@@ -1,6 +1,7 @@
 The series of satellites that were initiated with Landsat 1 in 1972.
 
-http://en.wikipedia.org/wiki/Landsat
+* http://en.wikipedia.org/wiki/Landsat
+* http://landsat.usgs.gov/
 
 Two of primary interest these days (since they still are operating many years beyond their expected end of life):
 
