@@ -1,6 +1,7 @@
 # Enhanced Thematic Mapper Plus (ETM+)
 
-The primary sensor of [[Landsat7]]  
+The primary sensor of [[Landsat7]] in the [[Landsat]] series.
+
 ### Overview 
 
 * [USGS spec page](http://landsat.gsfc.nasa.gov/about/etm+.html)
