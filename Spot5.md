@@ -7,18 +7,20 @@ Launched in 2002.  It is the fifth in the SPOT [[satellites]] series.  It has th
 
 ## HRG sensor
 
-The primary work horse for imaging with SPOT5 it provides the following bands:
+The HRG sensor primary work horse for imaging with SPOT5 it provides the following bands:
 
-* 2.5m PAN:
+* 2.5m PAN:  (the B scene)
  * 480-710 nm
-* 10m MultiSpectral 
- * Green: 500-590 nm
- * Red: 610-680 nm
+* 10m MultiSpectral (the J scene)
+ * Green: 500-590 nm 
+ * Red: 610-680 nm 
  * Near IR: 780-890 nm
 * 20m Shortwave IR
  * 1,580-1,750 nm
 
 The lack of a blue band means you can not create natural color imagery from SPOT5 data.  You have to generate psuedo-natural color imagery.  The PixelFactory application is able to create a blue band by doing voodoo involving the PAN band that include the blue wavelengths.
+
+When you get a level1a product it will be split into a scene pair (scene bundle) that is two separate zips.  The multispectral image (has a J in the name) and the PAN image (has a B in the name).
 
 ## HRS sensor
 
