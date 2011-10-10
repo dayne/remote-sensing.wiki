@@ -24,4 +24,6 @@ When you get a level1a product it will be split into a scene pair (scene bundle)
 
 ## HRS sensor
 
-The HRS sensor is a panchromatic imagery that points forward and backward allowing stereopair collection which in turn can be used to make the SPOT DEM product.  The SPOT DEM has a post spacing of about 20m.  Making it much better than most of the DEM data available for Alaska users (USGS NED 2 arc second ~ 60m postings).   This DEM is has been used widely as a void filler for the [[SRTM]] project.
+The HRS sensor is a panchromatic imagery that points forward and backward allowing stereopair collection which in turn can be used to make the SPOT DEM product.  The SPOT DEM has a post spacing of about 20m.  Making it much better than most of the DEM data available for Alaska users (USGS NED 2 arc second ~ 60m postings).   This DEM is has been used widely as a void filler for the [[SRTM]] project.  [SPOT DEM product description](http://www.satimagingcorp.com/satellite-sensors/SPOT_DEM_Product_Description_v1-1.pdf)
+
+
