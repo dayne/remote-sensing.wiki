@@ -4,6 +4,6 @@ Satellites - and their major [[sensors]] - I care about:
 * [[AQUA]] - [[MODIS]]
 * [[TERRA]] - [[MODIS]]
 * [[Landsat]] series - [[ETM+]] and [[TM]]
-* [[SPOT5]] - [[SPOT5 HRG]] & [[SPOT5 HRS]]
+* [[SPOT5]] - HRS and HRG sensors
 * [[DMSP]]
 * [[NPP]]
