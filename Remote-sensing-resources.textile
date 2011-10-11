@@ -39,7 +39,7 @@ collected since: 1999 (terra) and 2002 (aqua). 1 km and 250m pixels (+more) - fr
 
 h2. SPOT - French/commercial
 
-Primarily care about SPOT5 since we (UAF) have access to a pile of SPOT5 source scenes. - commercially available with restrictive licensing for purchasers. 
+Primarily care about [[SPOT5]] since we (UAF) have access to a pile of [[SPOT5]] source scenes. - commercially available with restrictive licensing for purchasers. 
 
 * "homepage":http://spot.com
 * "specs":http://www.satimagingcorp.com/satellite-sensors/spot-5.html
