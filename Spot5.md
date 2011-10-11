@@ -26,4 +26,6 @@ When you get a level1a product it will be split into a scene pair (scene bundle)
 
 The HRS sensor is a panchromatic imagery that points forward and backward allowing stereopair collection which in turn can be used to make the SPOT DEM product.  The SPOT DEM has a post spacing of about 20m.  Making it much better than most of the DEM data available for Alaska users (USGS NED 2 arc second ~ 60m postings).   This DEM is has been used widely as a void filler for the [[SRTM]] project.  [SPOT DEM product description](http://www.satimagingcorp.com/satellite-sensors/SPOT_DEM_Product_Description_v1-1.pdf)
 
+## Alaska Users
 
+SPOT5 typically comes with restrictive licensing and the cost is typically too much for students.  For Alaska Users this is changing through the [[SDMI]] [[AlaskaMapped]] project.  The [SDMI ortho](http://alaskamapped.org/ortho) project is making available SPOT5 L1A and ortho for all Academic, Federal, and State users.  A very valuable resource to Alaska GIS users.
