@@ -1,6 +1,6 @@
 Satellites - and their major [[sensors]] - I care about:
 
-* NOAA-?? series: [[AVHRR]]
+* NOAA-xx series with the [[AVHRR]] sensor
 * [[AQUA]] - [[MODIS]]
 * [[TERRA]] - [[MODIS]]
 * [[Landsat]] series - [[ETM+]] and [[TM]]
