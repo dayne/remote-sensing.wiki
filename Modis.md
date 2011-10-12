@@ -18,6 +18,7 @@ On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsf
  * Granules: NASA breaks up into 5 minute granules for download: 2330km by 2040km - 288 granules acquired in a day.
  * MODIS tile format : 1200km x 1200km non-overlapping in MODIS equal area sinusoidal projection centered on 0 lat 0 lon.
   * extreme distortion in shape and area for Alaskan users
+* [differences between Terra and Aqua (from NSIDC's perspective)](http://nsidc.org/data/modis/terra_aqua_differences/index.html)
 
 ### Dayne's notes:
 
