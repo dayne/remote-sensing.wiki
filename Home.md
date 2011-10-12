@@ -6,3 +6,5 @@ _Feel free to dive in and help organize and expand this effort_
  * [[sensors]]
  * [[satellites]]
 * [[remote sensing concepts]]
+ * [[NDVI]] - vegetation index
+ * [[NDSI]] - snow index
