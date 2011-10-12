@@ -12,3 +12,5 @@
 # Overview
 
 standardized method for comparing vegetation greenness between images with Red and NIR bands.  Values range from -1.0 to 1.0 but the vegetation typically ranges from 0.1 to 0.7.  Snow and clouds will cause values near zero.
+
+[[GINA]] offers a few different [NDVI datasets via WCS](http://docs.gina.alaska.edu/ndvi/) such as eMODIS NDVI weekly composites and AVHRR biweekly and weekly composites. 
