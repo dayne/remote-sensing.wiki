@@ -7,3 +7,4 @@
 ### Links
 
 * [Improved Snow Map paper using Landsat and MODIS](http://www.creaf.uab.es/miramon/publicat/papers/igarss07/Igarss2007_Cea.pdf)
+* [NSIDC's Aqua or Terra differences page](http://nsidc.org/data/modis/terra_aqua_differences/index.html)
