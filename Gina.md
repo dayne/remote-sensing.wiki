@@ -1,6 +1,6 @@
 # Geographic Information Network of Alaska
 
-Receives [[AVHRR]], [[MODIS]] data directly and through partnership with [[Gilmore Creek]] helps Alaska receive [[Landsat]] (5) and [[DMSP]].
+Receives [[AVHRR]], [[MODIS]] data directly and, in partnership with [[NOAA]], helps Alaska receive [[Landsat]] (5) and [[DMSP]].
 
 http://gina.alaska.edu
 
