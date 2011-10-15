@@ -7,3 +7,15 @@ Satellites - and their major [[sensors]] - I care about:
 * [[SPOT5]] - HRS and HRG sensors
 * [[DMSP]]
 * [[NPP]]
+
+High resolution - commercial satellites
+
+* [[IKONOS]] - 11km swath width - 5 bands 
+ * b1: 0.45 - 0.90 um at 1m  (pan)
+ * b2-4: 0.45 - 0.90 um at 4m (multispec)
+* [[QuickBird]] - 16km swath width - 5 bands
+ * b1: 0.45 - 0.90 um at 0.61m  (pan)
+ * b2-4: 0.45 - 0.90 um at 2.40m (multispec)
+* [[GeoEye-1]] - 15km swath width - 5 bands
+ * b1: 0.45 - 0.90 um at 0.41m # re-sampled to 0.5 for public distribution
+ * b2-4: 0.45-0.90 um at 1.64m
