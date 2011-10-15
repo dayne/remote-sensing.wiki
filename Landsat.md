@@ -2,6 +2,8 @@ The series of [[satellites]] that were initiated with Landsat 1 in 1972.
 
 * http://en.wikipedia.org/wiki/Landsat
 * http://landsat.usgs.gov/
+* http://earth.esa.int/pub/ESA_DOC/landsat_FAQ/ 
+ * discussion of gain settings (per-band grouping)
 
 Two of primary interest these days (since they still are operating many years beyond their expected end of life):
 
