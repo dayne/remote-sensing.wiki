@@ -10,4 +10,4 @@ Basic specs:
 * swath width: 3000km
 * resolution: 370/740 m 
 * 22 bands
-* 402-11800 nm of spectral coverate
+* 402-11800 nm of spectral coverage
