@@ -9,3 +9,4 @@ _Feel free to dive in and help organize and expand this effort_
  * [[NDVI]] - vegetation index
  * [[NDSI]] - snow index
  * [[NDWI]] - water index
+* [[software]]
