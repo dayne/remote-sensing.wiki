@@ -4,3 +4,5 @@
 * 694km orbit altitude
 
 Part of the [[SPOT]] family.
+
+http://en.wikipedia.org/wiki/Pleiades_(satellite)
