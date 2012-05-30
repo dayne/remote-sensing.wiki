@@ -7,6 +7,7 @@ Satellites - and their major [[sensors]] - I care about:
 * [[SPOT5]] - HRS and HRG sensors
 * [[DMSP]]
 * [[NPP]]
+* [[PLEIADES]]
 
 High resolution - commercial satellites (quick overview since minimal availability and large cost for acquiring)
 
