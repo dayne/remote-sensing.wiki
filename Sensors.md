@@ -5,5 +5,5 @@ The [[satellites]] page is probably a better starting page than this.
 * [[TM]] - [[Landsat]] specifically [[Landsat5]]
 * [[ETM+]] - [[Landsat]] specifically [[Landsat7]]
 * [[SPOT5]] HRS and HRG
-* [[VIIRS]] - on [[NPP]] (successfully launched and in testing)
+* [[VIIRS]] - on [[NPP]]
 * [[OLS | DMSP]] - on [[DMSP]]
