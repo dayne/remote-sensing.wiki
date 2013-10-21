@@ -10,3 +10,5 @@ _Feel free to dive in and help organize and expand this effort_
  * [[NDSI]] - snow index
  * [[NDWI]] - water index
 * [[software]]
+
+* [Imagery Specifications]
