@@ -11,4 +11,4 @@ _Feel free to dive in and help organize and expand this effort_
  * [[NDWI]] - water index
 * [[software]]
 
-* [Imagery Specifications]
+* [[Imagery Specifications]]
