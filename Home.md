@@ -10,5 +10,5 @@ Originally a place to document things related to the [UAF](http://www.uaf.edu) [
  * [[NDSI]] - snow index
  * [[NDWI]] - water index
 * [[software]]
-
 * [[Imagery Specifications]]
+* [[howtos]]
