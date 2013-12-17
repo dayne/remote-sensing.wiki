@@ -15,3 +15,5 @@ Uses the [Worldwide Reference System](http://landsat.gsfc.nasa.gov/about/wrs.htm
 * http://www.yale.edu/ceo/Documentation/Landsat_DN_to_Reflectance.pdf - converting DN to TOA reflectance
 
 * http://landsat.gsfc.nasa.gov/pdf_archive/LandsatImprovingLife.pdf
+
+* http://joelarson.com/landsat/2013/12/17/landsat-pan-sharpening-and-processing/
