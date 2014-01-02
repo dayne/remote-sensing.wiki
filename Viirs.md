@@ -15,3 +15,6 @@ Basic specs:
 * 402-11800 nm of spectral coverage
 
 Missing the absorption bands that atmospheric scientist enjoy about [[MODIS]].
+
+Image highlights:
+* http://imgur.com/gallery/LQ2ShB3 - Aurora over Alaska DNB image
