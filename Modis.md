@@ -20,7 +20,7 @@ On [[Terra]] and [[Aqua]] [[satellites]].  NASA's [MODIS specs](http://modis.gsf
   * extreme distortion in shape and area for Alaskan users
 * [differences between Terra and Aqua (from NSIDC's perspective)](http://nsidc.org/data/modis/terra_aqua_differences/index.html)
 
-### Dayne's notes:
+### Notes:
 
 [[NDVI]] from MODIS from red (b1) and NIR (b2):
 
@@ -34,3 +34,7 @@ The [NASA direct readout](http://directreadout.sci.gsfc.nasa.gov/) people provid
 
 * [CREFL](http://directreadout.sci.gsfc.nasa.gov/index.cfm?section=home&page=news2010#12/9/2010) - Corrected Reflectance
  * useful tool for atmospheric correction
+
+### Image Highlights
+
+* http://imgur.com/gallery/7g8SuN2 - MODIS Thermal of Bering Straights
