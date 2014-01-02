@@ -5,6 +5,7 @@ One of the [[sensors]] on the [[NPP]] [[satellite | satellites]] launched Oct 20
 * http://www.raytheon.com/capabilities/products/viirs/
 * http://npp.gsfc.nasa.gov/viirs.html # good overview
 * http://rammb.cira.colostate.edu/projects/npp/VIIRS_bands_and_bandwidths.pdf
+* http://rammb.cira.colostate.edu/projects/npp/Beginner_Guide_to_VIIRS_Imagery_Data.pdf
 
 Basic specs:
 
