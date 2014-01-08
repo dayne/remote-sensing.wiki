@@ -1,2 +1,1 @@
-
-### [[Suomi NPP]]
+### Suomi NPP moved to: [[SNPP]]
