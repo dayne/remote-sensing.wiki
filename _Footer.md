@@ -1,0 +1,1 @@
+This Wiki was originally created to capture information for a GEOS-422 class I took.  Still updating randomly since I have a pile of neurons wired to look here.
