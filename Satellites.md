@@ -8,6 +8,7 @@ Satellites - and their major [[sensors]] - I care about:
 * [[DMSP]]
 * [[NPP]]
 * [[PLEIADES]]
+* [[GOES-R]]
 
 High resolution - commercial satellites (quick overview since minimal availability and large cost for acquiring)
 
