@@ -2,4 +2,4 @@ A next generation GOES satellite - Geostationary Satellite.  In development by N
 
 Sensors:
 * [[ABI]] - Advanced Baseline Imager
-** http://www.goes-r.gov/education/ABI-bands-quick-info.html
+ * http://www.goes-r.gov/education/ABI-bands-quick-info.html
