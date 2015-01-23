@@ -1,3 +1,4 @@
+Dayne's super rough remote sensing overview - crafted with a mental focus on satellite and aerial sensor systems.
 
 1. **Location** - general locations you might typically think about a platform for remote sensing to be at:
  * Space
