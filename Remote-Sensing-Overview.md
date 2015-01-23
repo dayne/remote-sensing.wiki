@@ -1,5 +1,5 @@
 
-* *Location* - very general locations you might typically think about a platform for remote sensing to be at:
+* *Location* - general locations you might typically think about a platform for remote sensing to be at:
  * Space
  * Air
  * surface-land
@@ -17,6 +17,5 @@
   * LiDAR - light generally around visible spectrum range area
   * RADAR - radio spectum
  * *Passive* - sensor look for a signal from what it is measuring
-  * _Reflectance_ - reflectance on the source from an illumination source such as the Sun provides measured signal
-   * visible spectrum (red, green, blue) and such
+  * _Reflectance_ - reflectance on the source from an external illumination source such as the Sun
   * _Emittance_ - the object is generating a signal - for example thermal emittance
