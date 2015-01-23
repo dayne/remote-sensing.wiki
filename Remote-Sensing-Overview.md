@@ -1,18 +1,18 @@
 
-1. *Location* - general locations you might typically think about a platform for remote sensing to be at:
+1. **Location** - general locations you might typically think about a platform for remote sensing to be at:
  * Space
  * Air
  * surface-land
  * subsurface-sea
  * subsurface-land
-2. *Platform* - incomplete list of general types of platforms used to mount the sensor that nicely correlate to the locations.
+2. **Platform** - incomplete list of general types of platforms used to mount the sensor that nicely correlate to the locations.
  * Satellite
  * Airplane (aerial) & UAV (drone)
  * Terrestrial Vehicle
  * Boat
  * UAS (under water glider)
  * Hole
-3. *Sensor* type
+3. **Sensor** type
 * *Active* - sensor sends out a signal that it then looks for a response
  * LiDAR - light generally around visible spectrum range area
  * RADAR - radio spectrum
