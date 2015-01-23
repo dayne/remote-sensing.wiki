@@ -13,5 +13,5 @@
  * UAS (under water glider)
  * Hole
 3. **Sensor** type - *Active* vs _Passive_
-* Active being a sensor sends out a signal that it then looks for a response such as LiDAR (light) or SAR/RADAR (radio)
-* Passive sensor just looks at a particular part of the electromagnet spectrum for a signal.  Passive sensors can be broadly broken into two categories: _Reflectance_ - reflectance on the source from an external illumination source such as the Sun; and _Emittance_ - the object is generating a signal (for example thermal emittance)
+ * Active being a sensor sends out a signal that it then looks for a response such as LiDAR (light) or SAR/RADAR (radio)
+ * Passive sensor just looks at a particular part of the electromagnet spectrum for a signal.  Passive sensors can be broadly broken into two categories: _Reflectance_ - reflectance on the source from an external illumination source such as the Sun; and _Emittance_ - the object is generating a signal (for example thermal emittance)
