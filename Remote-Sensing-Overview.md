@@ -7,7 +7,7 @@ Dayne's super rough remote sensing overview - crafted with a mental focus on sat
  * subsurface-sea
  * subsurface-land
 2. **Platform** - incomplete list of general types of platforms used to mount the sensor that nicely correlate to the locations.
- * Satellite
+ * Satellite - [Active Satellite Overview](http://qz.com/296941/interactive-graphic-every-active-satellite-orbiting-earth/)
  * Airplane (aerial) & UAV (drone)
  * Terrestrial Vehicle
  * Boat
