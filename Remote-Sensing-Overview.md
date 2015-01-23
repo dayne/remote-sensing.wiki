@@ -13,9 +13,9 @@
  * UAS (under water glider)
  * Hole
 3. **Sensor** type
-* *Active* - sensor sends out a signal that it then looks for a response
- * LiDAR - light generally around visible spectrum range area
- * RADAR - radio spectrum
-* *Passive* - sensor look for a signal from what it is measuring
- * _Reflectance_ - reflectance on the source from an external illumination source such as the Sun
- * _Emittance_ - the object is generating a signal - for example thermal emittance
+ * *Active* - sensor sends out a signal that it then looks for a response
+ 1. LiDAR - light generally around visible spectrum range area
+ 2. RADAR - radio spectrum
+ * *Passive* - sensor look for a signal from what it is measuring
+ 1. _Reflectance_ - reflectance on the source from an external illumination source such as the Sun
+ 2. _Emittance_ - the object is generating a signal - for example thermal emittance
