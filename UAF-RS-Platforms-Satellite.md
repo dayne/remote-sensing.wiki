@@ -19,3 +19,4 @@ A *very incomplete* list of various buckets at UAF related to remote sensing pla
 # Land
 
 # Sea
+* The research boat: [sikuliaq](https://www.sikuliaq.alaska.edu/)
