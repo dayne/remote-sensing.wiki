@@ -8,7 +8,7 @@ A *very incomplete* list of various buckets at UAF related to remote sensing pla
 * 
 
 # Air
-* ACUASI
+* [ACUASI](http://acuasi.alaska.edu/)
  * [[UAV]] or Drones - aerial, lidar, infrared, thermal, and other sensors mounted on UAVs.
 * UAF-Remote Sensing
  * [AK-ArISE](http://www.uaf.edu/insar/ak_arise/) - SAR sensor
