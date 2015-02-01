@@ -3,9 +3,9 @@ Dayne's super rough remote sensing overview - crafted with a mental focus on sat
 1. **Location** - general locations you might typically think about a platform for remote sensing to be at:
  * Space
  * Air
- * surface-land
- * subsurface-sea
- * subsurface-land
+ * Surface-land
+ * Subsurface Sea
+ * Subsurface Land
 2. **Platform** - incomplete list of general types of platforms used to mount the sensor that nicely correlate to the locations.
  * Satellite - [Active Satellite Overview](http://qz.com/296941/interactive-graphic-every-active-satellite-orbiting-earth/)
  * Airplane (aerial) & UAV (drone)
