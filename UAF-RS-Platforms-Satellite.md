@@ -2,7 +2,7 @@ A *very incomplete* list of various buckets at UAF related to remote sensing pla
 
 # Space
 * GINA - Satellite Direct Broadcast Reception
- * [[AQUA]], [[TERRA], [[AVHRR]], [[Fengyun]], [[DSMP]], [[SNPP]]
+ * [[AQUA]], [[TERRA]], [[AVHRR]], [[Fengyun]], [[DSMP]], [[SNPP]]
 * ASF - Satellite Downlink Reception
  * [[SAR]], (geonorth), (others)
 * 
