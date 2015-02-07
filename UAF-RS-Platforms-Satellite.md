@@ -1,5 +1,9 @@
 A *very incomplete* list of various buckets at UAF related to remote sensing platforms.  
 
+This page is supposed to be a very general answer to this type of question:
+
+*...(it would be) interesting to me to learn more about all of the capabilities that UAF has within this field – what do we own, download, have access to, etc. And, outside of UAF what do others in Alaska do? I hear about Aerometrics and other organizations but wonder what they offer as outputs and services. -UAF researcher*
+
 # Space
 * GINA - Satellite Direct Broadcast Reception
  * [[AQUA]], [[TERRA]], [[AVHRR]], [[Fengyun]], [[DSMP]], [[SNPP]]
