@@ -9,7 +9,7 @@ Launched in 2002.  It is the fifth in the SPOT [[satellites]] series.  It has th
 
 The HRG sensor primary work horse for imaging with SPOT5 it provides the following bands:
 
-* 2.5m PAN:  (the B scene)
+* 5m (2.5m) PAN:  (the B scene)
  * 480-710 nm
 * 10m MultiSpectral (the J scene)
  * Green: 500-590 nm 
