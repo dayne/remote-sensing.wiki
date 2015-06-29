@@ -9,6 +9,7 @@ Satellites - and their major [[sensors]] - I care about:
 * [[NPP]]
 * [[PLEIADES]]
 * [[GOES-R]]
+* [[Sentinel-2]]
 
 High resolution - commercial satellites (quick overview since minimal availability and large cost for acquiring)
 
